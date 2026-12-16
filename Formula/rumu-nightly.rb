@@ -1,24 +1,24 @@
 class RumuNightly < Formula
   desc "Small, calm AI agent with a good memory (nightly build)"
   homepage "https://github.com/rumu-dev/rumu"
-  version "0.1.0-nightly.202612140731"
+  version "0.1.0-nightly.202612160825"
   license any_of: ["MIT", "Apache-2.0"]
 
   on_macos do
     on_arm do
-      url "https://github.com/rumu-dev/rumu/releases/download/nightly/rumu-0.1.0-nightly.202612140731-aarch64-apple-darwin.tar.gz"
-      sha256 "8779950b58357b8bb2ca5fb858cc38628836ca248802520b400c3e814656e008"
+      url "https://github.com/rumu-dev/rumu/releases/download/nightly/rumu-0.1.0-nightly.202612160825-aarch64-apple-darwin.tar.gz"
+      sha256 "16ea5cffa086d9a15ceb69d61b008fb11e9043bf78cd066e6d4c9d148d16c393"
     end
   end
 
   on_linux do
     on_intel do
-      url "https://github.com/rumu-dev/rumu/releases/download/nightly/rumu-0.1.0-nightly.202612140731-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "67072249f2c028889a13296a3aa4219d417fb0327752b6db02d8629632b93bd1"
+      url "https://github.com/rumu-dev/rumu/releases/download/nightly/rumu-0.1.0-nightly.202612160825-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "404bd830e66e949d55ceb13b003d9f1ae46ae8fb53471c21c462a1ebb6dab182"
     end
     on_arm do
-      url "https://github.com/rumu-dev/rumu/releases/download/nightly/rumu-0.1.0-nightly.202612140731-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "65a7eea1be22b132b3359bf51ceb42b718b5c7f74b6fdf5d485d13d1af1980b0"
+      url "https://github.com/rumu-dev/rumu/releases/download/nightly/rumu-0.1.0-nightly.202612160825-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "0eddb5c3af50b82f2962360b61645f85c4a79e0ab4d423b1f6475b9dd8b5f1f3"
     end
   end
 
